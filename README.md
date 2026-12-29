@@ -1,27 +1,24 @@
-# Healthcare Management System (HMS) — Manual QA Testing
+# Healthcare Management System — Manual QA Portfolio
 
-A manual software quality assurance project focused on checking the fields and functional behavior of a Healthcare Management System.
+Manual functional testing and field validation for a healthcare management system.
 
-## QA deliverable
+## Portfolio artifacts
 
-| Artifact | Purpose |
-| --- | --- |
-| [HMS Test Case.xlsx](HMS%20Test%20Case.xlsx) | Manual test case workbook for the system |
+| Artifact | Purpose | Status |
+|---|---|---|
+| [Original HMS test workbook](HMS%20Test%20Case.xlsx) | Existing manual testing work | Preserved; contents not independently audited |
+| [Test plan](docs/test-plan.md) | Scope, risk-based approach and criteria | Proposed |
+| [Supplementary test cases](docs/test-cases.md) | Eight functional and negative scenarios | Not executed |
+| [Defect and execution templates](docs/defect-and-execution-template.md) | Repeatable reporting and evidence capture | Template |
 
-## Testing focus
+## Testing approach
 
-- Functional testing of application fields and workflows
-- Field-level validation and relevant input scenarios
-- Documenting test cases for repeatable manual verification
+Requirements review → test design → authorized execution → defect reporting → retest and regression.
 
-## How to review
+## Scope and limitations
 
-1. Open or download the test case workbook.
-2. Review the documented scenarios, steps, and expected behavior.
-3. Use the applicable test cases when validating an authorized test environment.
-
-This repository showcases manual testing documentation. It does not include the HMS application source code or a runnable automation suite.
+The application source and runnable environment are not included. Supplementary cases are illustrative and require confirmed requirements. No new execution results or defects are claimed. Use only authorized test environments and synthetic patient data.
 
 ## Skills demonstrated
 
-Manual testing · Test case design · Functional verification · QA documentation
+Manual testing, functional validation, test design, risk-based planning and QA documentation.
