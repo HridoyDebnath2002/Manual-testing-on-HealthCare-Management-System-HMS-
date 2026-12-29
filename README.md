@@ -22,3 +22,9 @@ The application source and runnable environment are not included. Supplementary 
 ## Skills demonstrated
 
 Manual testing, functional validation, test design, risk-based planning and QA documentation.
+
+## Extended test design
+
+- [Functional test design](docs/functional-test-design.md) — 29 proposed cases across six areas; overlaps with initial examples are possible.
+- [Requirements traceability](docs/requirements-traceability.md) — provisional requirement-to-test mapping.
+- [Test summary](docs/test-summary.md) — design status and execution limitations.
